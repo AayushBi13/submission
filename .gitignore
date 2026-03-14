@@ -1,0 +1,21 @@
+# Puppet SSL artifacts
+**/ssl/
+
+# Puppet runtime data
+**/state.yaml
+**/last_run_report.yaml
+**/last_run_summary.yaml
+
+# Docker and local artifacts
+*.log
+*.tmp
+.env
+
+# VS Code
+.vscode/
+
+# Python virtual environment (if used locally)
+.venv/
+
+# Local challenge source material
+Puppet Challenge.pdf

@@ -1,0 +1,17 @@
+version: "3.8"
+
+services:
+  puppet-server:
+    build: .
+    container_name: puppet-server
+    hostname: puppet-server
+    ports:
+      - "8140:8140"
+    volumes:
+      - ./data:/etc/puppetlabs/code/environments/production
+      - ./modules:/etc/puppetlabs/code/modules
+      - puppetserver-ssl:/etc/puppetlabs/puppet/ssl
+    restart: unless-stopped
+
+volumes:
+  puppetserver-ssl:
